@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Presentation Portfolio</title>
+  <style>
+    body {
+      font-family: "Helvetica Neue", sans-serif;
+      background-color: #f4f4f9;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+
+    header p {
+      margin: 10px 0 0;
+      font-size: 1.1em;
+      opacity: 0.8;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+      padding: 30px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #003366;
+    }
+
+    .slide-container {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 550px;
+      border: none;
+      border-radius: 8px;
+    }
+
+    /* Disable right-click to prevent download */
+    iframe {
+      pointer-events: auto;
+    }
+
+    .note {
+      text-align: center;
+      color: #777;
+      font-size: 0.9em;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      color: #777;
+      font-size: 0.9em;
+    }
+
+    .file-list {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .file-btn {
+      background: #003366;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .file-btn:hover {
+      background: #0055aa;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Presentation Portfolio</h1>
+    <p>Explore my English presentation slides and research works</p>
+  </header>
+
+  <section>
+    <h2>Presentation: The Future of AI Communication</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+      This presentation explores the evolution of AI-powered communication tools and their impact on human collaboration and creativity.
+    </p>
+
+    <div class="slide-container">
+      <!-- Embed your PDF presentation here -->
+      <iframe src="https://docs.google.com/gview?url=https://yourdomain.com/presentation.pdf&embedded=true"></iframe>
+      <p class="note">Use the viewer above to navigate the slides. Downloading is disabled.</p>
+    </div>
+
+    <div class="file-list">
+      <a href="#" class="file-btn">PPTX (View Only)</a>
+      <a href="#" class="file-btn">PDF (View Only)</a>
+      <a href="#" class="file-btn">Word Summary</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Your Name | All rights reserved.
+  </footer>
+
+</body>
+</html>
